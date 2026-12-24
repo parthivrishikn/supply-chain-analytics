@@ -1,0 +1,27 @@
+Columns:
+date
+day_of_week
+is_weekend
+is_festival_peak
+orders_total
+orders_north
+orders_south
+orders_central
+orders_west
+avg_items_per_order
+avg_weight_per_order_kg
+avg_volume_per_order_cuft
+total_weight_kg
+total_volume_cuft
+rain_event
+rain_intensity_mm
+bike_eligible_orders
+truck_orders
+volume_for_bikes_cuft
+volume_for_trucks_cuft
+trucks_required
+bikes_required
+avg_route_distance_km
+
+First row:
+{'date': Timestamp('2024-01-01 00:00:00'), 'day_of_week': 'Monday', 'is_weekend': 0, 'is_festival_peak': 0, 'orders_total': 2050, 'orders_north': 776, 'orders_south': 307, 'orders_central': 652, 'orders_west': 315, 'avg_items_per_order': 1.95751224913211, 'avg_weight_per_order_kg': 3.0594609225728, 'avg_volume_per_order_cuft': 0.449748220772979, 'total_weight_kg': 6271.89489127424, 'total_volume_cuft': 921.983852584608, 'rain_event': 0, 'rain_intensity_mm': 0.0, 'bike_eligible_orders': 1071, 'truck_orders': 979, 'volume_for_bikes_cuft': 481.680344447861, 'volume_for_trucks_cuft': 440.303508136747, 'trucks_required': 2, 'bikes_required': 33, 'avg_route_distance_km': 50.0597560975609}

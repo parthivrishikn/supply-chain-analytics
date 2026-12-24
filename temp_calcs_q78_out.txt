@@ -1,0 +1,18 @@
+--- Q7 ZONE STD ---
+      Zone  Standard Deviation
+0    North          303.323656
+1    South          293.984157
+2  Central          279.933976
+3     West          259.174761
+
+--- Q8 UTILIZATION ---
+                  Metric  Value (%)
+0    Current Utilization  30.137812
+1  Optimized Utilization  70.017705
+
+--- Q4/Q5 MODEL COMP ---
+           Model      RMSE      MAPE
+0          ARIMA  1.258001  0.279875
+1  Random Forest  0.765689  0.201104
+2        XGBoost  0.850394  0.205775
+

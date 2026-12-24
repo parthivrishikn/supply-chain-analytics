@@ -1,0 +1,15 @@
+--- DIWALI ---
+           Metric     Value
+0  Current Trucks  2.909836
+1   Diwali Trucks  3.675442
+
+--- RAIN ---
+               Metric     Value
+0       Normal Trucks  2.877966
+1  Severe Rain Trucks  2.928571
+
+--- BIKE ---
+                         Metric     Value
+0                Current Trucks  2.909836
+1  Optimized Trucks (Bike +15%)  1.749351
+

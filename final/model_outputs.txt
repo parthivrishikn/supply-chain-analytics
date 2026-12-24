@@ -1,0 +1,51 @@
+==================================================
+LOADING DATA
+==================================================
+
+==================================================
+SECTION A: NUMERICAL INSIGHTS
+==================================================
+Rain increases truck requirement by ~5.7%
+North zone contributes ~30.6% of total demand
+North zone has highest variability (std = 303.32)
+
+==================================================
+SECTION B: FORECASTING MODEL OUPUTS
+==================================================
+Model Comparison Table:
+Model	RMSE	MAPE
+ARIMA	1.26	27.99%
+RF	0.73	20.24%
+XGBoost	0.90	20.65%
+
+ARIMA captures temporal trends but lacks external feature integration, resulting in lower accuracy compared to ML models.
+
+==================================================
+SECTION C: UTILIZATION & ALLOCATION
+==================================================
+Utilization improved from 30.1% to 70.0%
+Dynamic allocation reduces error by 49.2% compared to static
+
+==================================================
+SECTION D: SCENARIO ANALYSIS
+==================================================
+Trucks increase from 3.1 to 3.8 when demand increases by 25% (≈22% increase)
+Truck requirement reduces by 54.3% when bike deliveries increase by 15%
+Truck requirement increases from 3.2 to 3.2 under heavy rain (>50 mm) (≈2% increase)
+
+==================================================
+SECTION E: MANAGERIAL COST OUTCOMES
+==================================================
+Total cost reduced by 38.8% after optimization
+Cost per order reduced from $9.52 to $5.81
+
+==================================================
+FINAL SUMMARY TABLE
+==================================================
+Metric	Value
+Best Model	XGBoost
+RMSE	0.90 Trucks
+Cost Reduction	38.8%
+Utilization Increase	39.9%
+
+The proposed system improves fleet utilization, reduces operational costs, and enhances delivery efficiency under dynamic demand conditions.
